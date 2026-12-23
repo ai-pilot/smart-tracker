@@ -12,7 +12,7 @@
       "instructions": "Extract the product name 'Apple 2025 MacBook Air (15-inch, Apple M4 chip with 10-core CPU and 10-core GPU, 24GB Unified Memory, 512GB) - Midnight;Arabic/English' and its current selling price 'AED 5,332.00'. Also, extract the 'List Price: AED 6,679.00' if available.",
       "interval_min": 30,
       "heartbeat": false,
-      "last_run": 1798039860,
+      "last_run": 1798059889,
       "snapshot": {
         "items": [
           {
@@ -38,45 +38,9 @@
       "instructions": "Extract the name and price of every product listed on all pages. Filter these products by excluding any item where its name contains 'AppleCare+', 'Charger', 'Cable', 'Wallet', 'Pencil', or 'AirTag'. Also exclude items where the name contains 'Case' AND does not contain 'Watch', or where the name contains 'Strap' AND does not contain 'Watch'. Track new and removed items from this filtered list.",
       "interval_min": 30,
       "heartbeat": false,
-      "last_run": 1798039867,
+      "last_run": 1798059893,
       "snapshot": {
         "items": [
-          {
-            "key": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Burgundy Trail Loop",
-            "value": "615,193 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Burgundy Alpine Loop",
-            "value": "615,193 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "Apple Watch Series 12 GPS 46mm Space Grey Aluminium Case with Navy Blue Sport Band",
-            "value": "345,961 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "Apple Watch Series 12 GPS 46mm Black Aluminium Case with Black Sport Band",
-            "value": "345,961 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Black Titanium Milanese Loop",
-            "value": "692,116 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "Apple Watch SE 3 GPS 44mm Midnight Aluminium Case with Navy Blue Sport Band",
-            "value": "215,191 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
           {
             "key": "AirPods 5",
             "value": "105,578 Rewards",
@@ -84,46 +48,10 @@
             "detail": ""
           },
           {
-            "key": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Translucent Grey Ocean Band",
-            "value": "615,193 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "AirPods 5 with Wireless Charging Case",
-            "value": "120,962 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
-            "key": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Translucent Black Ocean Band",
-            "value": "615,193 Rewards",
-            "category": "Electronics",
-            "detail": ""
-          },
-          {
             "key": "iPhone 17 256GB",
-            "value": "730,577 Rewards",
+            "value": "From 730,577 Rewards",
             "category": "Electronics",
-            "detail": "From"
-          },
-          {
-            "key": "iPad 11-inch (A16) Wi-Fi 128GB",
-            "value": "365,192 Rewards",
-            "category": "Electronics",
-            "detail": "From"
-          },
-          {
-            "key": "iPhone Air 256GB",
-            "value": "903,654 Rewards",
-            "category": "Electronics",
-            "detail": "From"
-          },
-          {
-            "key": "iPad 11-inch (A16) Wi-Fi 256GB",
-            "value": "442,115 Rewards",
-            "category": "Electronics",
-            "detail": "From"
+            "detail": ""
           },
           {
             "key": "AirPods Pro 3",
@@ -132,7 +60,7 @@
             "detail": ""
           }
         ],
-        "summary": "Found 15 tracked products after exclusions (excluded AppleCare+, Wallet, Pencil, and non-Watch Case/Strap items); prices captured in Rewards."
+        "summary": "Found 3 tracked products after filtering exclusions (excluded AppleCare+ plans, Pencil items, and 'Wireless Charging Case' item)."
       },
       "created": 1783504502,
       "errors": 0,
