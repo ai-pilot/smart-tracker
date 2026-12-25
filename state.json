@@ -12,7 +12,7 @@
       "instructions": "Extract the product name 'Apple 2025 MacBook Air (15-inch, Apple M4 chip with 10-core CPU and 10-core GPU, 24GB Unified Memory, 512GB) - Midnight;Arabic/English' and its current selling price 'AED 5,332.00'. Also, extract the 'List Price: AED 6,679.00' if available.",
       "interval_min": 30,
       "heartbeat": false,
-      "last_run": 1798215286,
+      "last_run": 1798233972,
       "snapshot": {
         "items": [
           {
@@ -38,7 +38,7 @@
       "instructions": "Extract the name and price of every product listed on all pages. Filter these products by excluding any item where its name contains 'AppleCare+', 'Charger', 'Cable', 'Wallet', 'Pencil', or 'AirTag'. Also exclude items where the name contains 'Case' AND does not contain 'Watch', or where the name contains 'Strap' AND does not contain 'Watch'. Track new and removed items from this filtered list.",
       "interval_min": 30,
       "heartbeat": false,
-      "last_run": 1798162305,
+      "last_run": 1798233975,
       "snapshot": {
         "items": [
           {
@@ -49,15 +49,15 @@
           },
           {
             "key": "iPhone 17 256GB",
-            "value": "730,577 Rewards",
+            "value": "From 730,577 Rewards",
             "category": "Electronics",
-            "detail": "Listed as 'From 730,577 Rewards'"
+            "detail": ""
           },
           {
             "key": "iPhone 17 512GB",
-            "value": "894,038 Rewards",
+            "value": "From 894,038 Rewards",
             "category": "Electronics",
-            "detail": "Listed as 'From 894,038 Rewards'"
+            "detail": ""
           },
           {
             "key": "AirPods Pro 3",
@@ -66,10 +66,10 @@
             "detail": ""
           }
         ],
-        "summary": "Found 12 products on page; 4 included after exclusions (excluded AppleCare+ plans and items containing 'Case'/'Pencil')."
+        "summary": "Found 12 products on page; 4 included after exclusions (excluded AppleCare+ plans, Pencil items, and 'Wireless Charging Case' item)."
       },
       "created": 1783504502,
-      "errors": 2,
+      "errors": 0,
       "short_url": "https://tinyurl.com/2xv5h6e2",
       "report_removed": true
     }
